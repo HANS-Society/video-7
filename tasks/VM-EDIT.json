@@ -1,0 +1,15 @@
+{
+  "key": "VM-EDIT",
+  "kind": "build",
+  "title": "Animate ten scenes in portrait and landscape",
+  "ubai": 288000,
+  "hours": 24,
+  "dependsOn": [],
+  "paths": [
+    "film/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/edit.test.mjs"
+  ]
+}

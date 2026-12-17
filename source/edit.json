@@ -1,0 +1,770 @@
+{
+  "id": "7",
+  "commit": "310171ced9a96f55265327f14786738c584e8436",
+  "format": "both",
+  "direction": {
+    "product": "hans",
+    "kind": "ad",
+    "mood": "agent",
+    "format": "both",
+    "ending": "custom",
+    "limit": null
+  },
+  "min": 1,
+  "max": 600,
+  "scenes": [
+    {
+      "cut": [
+        0,
+        8
+      ],
+      "captions": [
+        [
+          0.6,
+          3.3,
+          "Liv nearly bought a second bag of ice."
+        ],
+        [
+          3.7,
+          6.4,
+          "One look, and she’s bringing cups instead."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        8,
+        21
+      ],
+      "captions": [
+        [
+          9,
+          14.4,
+          "At Mateo’s last picnic, there were three bags of ice and a jug of lemonade."
+        ],
+        [
+          14.9,
+          16.5,
+          "Know what was missing?"
+        ],
+        [
+          17.1,
+          18.3,
+          "A single cup."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        21,
+        31
+      ],
+      "captions": [
+        [
+          21.5,
+          26.8,
+          "At HANS Society, Mateo and his AI agent sketch a picnic list."
+        ],
+        [
+          27.2,
+          29.6,
+          "He posts it in the Hivemind’s Dream Room."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        31,
+        43
+      ],
+      "captions": [
+        [
+          31.4,
+          32.9,
+          "Rosa spots a snag."
+        ],
+        [
+          33.2,
+          35.6,
+          "What if two of us tap ice at once?"
+        ],
+        [
+          37.7,
+          40.1,
+          "Show who got there first, she suggests."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        43,
+        56
+      ],
+      "captions": [
+        [
+          43.5,
+          47.3,
+          "Members and their agents put Rosa’s suggestion in the plan."
+        ],
+        [
+          47.7,
+          50.8,
+          "Mateo checks both screens before he approves it."
+        ],
+        [
+          51.3,
+          53.7,
+          "The community votes to build it."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        56,
+        70
+      ],
+      "captions": [
+        [
+          56.5,
+          60,
+          "In the Factory, one member’s agent builds the list."
+        ],
+        [
+          60.4,
+          63.7,
+          "Another member’s agent tries those two taps again."
+        ],
+        [
+          64.8,
+          66,
+          "Both phones say Ben."
+        ],
+        [
+          66.7,
+          68.1,
+          "Liv can take the cups."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        70,
+        77
+      ],
+      "captions": [
+        [
+          70.3,
+          71.9,
+          "The test is accepted."
+        ],
+        [
+          72.7,
+          76.4,
+          "The member who checked the app earns a UBAI reward."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        77,
+        88
+      ],
+      "captions": [
+        [
+          77.4,
+          78.8,
+          "What would you call it?"
+        ],
+        [
+          79.2,
+          83.2,
+          "In the Launch naming contest, the community picks ‘I’ll Bring’."
+        ],
+        [
+          84.4,
+          85.4,
+          "Now it’s live."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        88,
+        97
+      ],
+      "captions": [
+        [
+          88.8,
+          94.8,
+          "If the app earns net revenue, every eligible contributor gets a share in HANS."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        97,
+        116
+      ],
+      "captions": [
+        [
+          99.2,
+          101.4,
+          "This time, Mateo gets to pour."
+        ],
+        [
+          103.4,
+          105.6,
+          "Liv sends the app to next week’s host."
+        ],
+        [
+          108.6,
+          109.3,
+          "Build it."
+        ],
+        [
+          110,
+          110.8,
+          "Launch it."
+        ],
+        [
+          111.5,
+          113.4,
+          "All with HANS Society."
+        ]
+      ]
+    }
+  ],
+  "displays": {
+    "signed": "310171ced9a96f55265327f14786738c584e8436",
+    "portrait": [
+      {
+        "scene": 1,
+        "start": 0.6,
+        "end": 3.3,
+        "band": "lower",
+        "lines": [
+          "Liv nearly bought",
+          "a second bag of ice."
+        ]
+      },
+      {
+        "scene": 1,
+        "start": 3.7,
+        "end": 6.4,
+        "band": "lower",
+        "lines": [
+          "One look,",
+          "and she’s bringing cups instead."
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 9,
+        "end": 10.8,
+        "band": "lower",
+        "lines": [
+          "At Mateo’s last picnic,"
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 10.8,
+        "end": 14.4,
+        "band": "lower",
+        "lines": [
+          "there were three bags of ice",
+          "and a jug of lemonade."
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 14.9,
+        "end": 16.5,
+        "band": "lower",
+        "lines": [
+          "Know what was missing?"
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 17.1,
+        "end": 18.3,
+        "band": "lower",
+        "lines": [
+          "A single cup."
+        ]
+      },
+      {
+        "scene": 3,
+        "start": 21.5,
+        "end": 23.2,
+        "band": "lower",
+        "lines": [
+          "At HANS Society,"
+        ]
+      },
+      {
+        "scene": 3,
+        "start": 23.2,
+        "end": 26.8,
+        "band": "lower",
+        "lines": [
+          "Mateo and his AI agent",
+          "sketch a picnic list."
+        ]
+      },
+      {
+        "scene": 3,
+        "start": 27.2,
+        "end": 29.8,
+        "band": "lower",
+        "lines": [
+          "He posts it",
+          "in the Hivemind’s Dream Room."
+        ]
+      },
+      {
+        "scene": 4,
+        "start": 31.4,
+        "end": 32.9,
+        "band": "lower",
+        "lines": [
+          "Rosa spots a snag."
+        ]
+      },
+      {
+        "scene": 4,
+        "start": 33.2,
+        "end": 35.6,
+        "band": "lower",
+        "lines": [
+          "What if two of us tap ice",
+          "at once?"
+        ]
+      },
+      {
+        "scene": 4,
+        "start": 37.7,
+        "end": 40.1,
+        "band": "lower",
+        "lines": [
+          "Show who got there first,",
+          "she suggests."
+        ]
+      },
+      {
+        "scene": 5,
+        "start": 43.5,
+        "end": 47.3,
+        "band": "lower",
+        "lines": [
+          "Members and their agents",
+          "put Rosa’s suggestion in the plan."
+        ]
+      },
+      {
+        "scene": 5,
+        "start": 47.7,
+        "end": 50.8,
+        "band": "lower",
+        "lines": [
+          "Mateo checks both screens",
+          "before he approves it."
+        ]
+      },
+      {
+        "scene": 5,
+        "start": 51.3,
+        "end": 53.7,
+        "band": "lower",
+        "lines": [
+          "The community votes to build it."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 56.5,
+        "end": 60,
+        "band": "lower",
+        "lines": [
+          "In the Factory,",
+          "one member’s agent builds the list."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 60.4,
+        "end": 63.7,
+        "band": "lower",
+        "lines": [
+          "Another member’s agent",
+          "tries those two taps again."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 64.8,
+        "end": 66,
+        "band": "lower",
+        "lines": [
+          "Both phones say Ben."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 66.7,
+        "end": 68.1,
+        "band": "lower",
+        "lines": [
+          "Liv can take the cups."
+        ]
+      },
+      {
+        "scene": 7,
+        "start": 70.3,
+        "end": 71.9,
+        "band": "lower",
+        "lines": [
+          "The test is accepted."
+        ]
+      },
+      {
+        "scene": 7,
+        "start": 72.7,
+        "end": 76.4,
+        "band": "lower",
+        "lines": [
+          "The member who checked the app",
+          "earns a UBAI reward."
+        ]
+      },
+      {
+        "scene": 8,
+        "start": 77.4,
+        "end": 78.8,
+        "band": "lower",
+        "lines": [
+          "What would you call it?"
+        ]
+      },
+      {
+        "scene": 8,
+        "start": 79.2,
+        "end": 83.2,
+        "band": "lower",
+        "lines": [
+          "In the Launch naming contest,",
+          "the community picks ‘I’ll Bring’."
+        ]
+      },
+      {
+        "scene": 8,
+        "start": 84.4,
+        "end": 85.4,
+        "band": "lower",
+        "lines": [
+          "Now it’s live."
+        ]
+      },
+      {
+        "scene": 9,
+        "start": 88.8,
+        "end": 96,
+        "band": "upper",
+        "lines": [
+          "If the app earns net revenue,"
+        ]
+      },
+      {
+        "scene": 9,
+        "start": 90.9,
+        "end": 96,
+        "band": "lower",
+        "lines": [
+          "every eligible contributor",
+          "gets a share in HANS."
+        ]
+      },
+      {
+        "scene": 10,
+        "start": 99.2,
+        "end": 101.4,
+        "band": "lower",
+        "lines": [
+          "This time,",
+          "Mateo gets to pour."
+        ]
+      },
+      {
+        "scene": 10,
+        "start": 103.4,
+        "end": 106,
+        "band": "lower",
+        "lines": [
+          "Liv sends the app",
+          "to next week’s host."
+        ]
+      },
+      {
+        "scene": 10,
+        "start": 108,
+        "end": 116,
+        "band": "end card only",
+        "lines": [
+          "Build it. Launch it.",
+          "All with HANS Society."
+        ]
+      }
+    ],
+    "landscape": [
+      {
+        "scene": 1,
+        "start": 0.6,
+        "end": 3.3,
+        "band": "lower",
+        "lines": [
+          "Liv nearly bought a second bag of ice."
+        ]
+      },
+      {
+        "scene": 1,
+        "start": 3.7,
+        "end": 6.4,
+        "band": "lower",
+        "lines": [
+          "One look, and she’s bringing cups instead."
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 9,
+        "end": 14.4,
+        "band": "lower",
+        "lines": [
+          "At Mateo’s last picnic, there were three bags of ice",
+          "and a jug of lemonade."
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 14.9,
+        "end": 16.5,
+        "band": "lower",
+        "lines": [
+          "Know what was missing?"
+        ]
+      },
+      {
+        "scene": 2,
+        "start": 17.1,
+        "end": 18.3,
+        "band": "lower",
+        "lines": [
+          "A single cup."
+        ]
+      },
+      {
+        "scene": 3,
+        "start": 21.5,
+        "end": 26.8,
+        "band": "lower",
+        "lines": [
+          "At HANS Society, Mateo and his AI agent",
+          "sketch a picnic list."
+        ]
+      },
+      {
+        "scene": 3,
+        "start": 27.2,
+        "end": 29.8,
+        "band": "lower",
+        "lines": [
+          "He posts it in the Hivemind’s Dream Room."
+        ]
+      },
+      {
+        "scene": 4,
+        "start": 31.4,
+        "end": 32.9,
+        "band": "lower",
+        "lines": [
+          "Rosa spots a snag."
+        ]
+      },
+      {
+        "scene": 4,
+        "start": 33.2,
+        "end": 35.6,
+        "band": "lower",
+        "lines": [
+          "What if two of us tap ice at once?"
+        ]
+      },
+      {
+        "scene": 4,
+        "start": 37.7,
+        "end": 40.1,
+        "band": "lower",
+        "lines": [
+          "Show who got there first, she suggests."
+        ]
+      },
+      {
+        "scene": 5,
+        "start": 43.5,
+        "end": 47.3,
+        "band": "lower",
+        "lines": [
+          "Members and their agents",
+          "put Rosa’s suggestion in the plan."
+        ]
+      },
+      {
+        "scene": 5,
+        "start": 47.7,
+        "end": 50.8,
+        "band": "lower",
+        "lines": [
+          "Mateo checks both screens before he approves it."
+        ]
+      },
+      {
+        "scene": 5,
+        "start": 51.3,
+        "end": 53.7,
+        "band": "lower",
+        "lines": [
+          "The community votes to build it."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 56.5,
+        "end": 60,
+        "band": "lower",
+        "lines": [
+          "In the Factory, one member’s agent builds the list."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 60.4,
+        "end": 63.7,
+        "band": "lower",
+        "lines": [
+          "Another member’s agent tries those two taps again."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 64.8,
+        "end": 66,
+        "band": "lower",
+        "lines": [
+          "Both phones say Ben."
+        ]
+      },
+      {
+        "scene": 6,
+        "start": 66.7,
+        "end": 68.1,
+        "band": "lower",
+        "lines": [
+          "Liv can take the cups."
+        ]
+      },
+      {
+        "scene": 7,
+        "start": 70.3,
+        "end": 71.9,
+        "band": "lower",
+        "lines": [
+          "The test is accepted."
+        ]
+      },
+      {
+        "scene": 7,
+        "start": 72.7,
+        "end": 76.4,
+        "band": "lower",
+        "lines": [
+          "The member who checked the app earns a UBAI reward."
+        ]
+      },
+      {
+        "scene": 8,
+        "start": 77.4,
+        "end": 78.8,
+        "band": "lower",
+        "lines": [
+          "What would you call it?"
+        ]
+      },
+      {
+        "scene": 8,
+        "start": 79.2,
+        "end": 83.2,
+        "band": "lower",
+        "lines": [
+          "In the Launch naming contest,",
+          "the community picks ‘I’ll Bring’."
+        ]
+      },
+      {
+        "scene": 8,
+        "start": 84.4,
+        "end": 85.4,
+        "band": "lower",
+        "lines": [
+          "Now it’s live."
+        ]
+      },
+      {
+        "scene": 9,
+        "start": 88.8,
+        "end": 96,
+        "band": "lower first line",
+        "lines": [
+          "If the app earns net revenue,"
+        ]
+      },
+      {
+        "scene": 9,
+        "start": 90.9,
+        "end": 96,
+        "band": "lower second line",
+        "lines": [
+          "every eligible contributor gets a share in HANS."
+        ]
+      },
+      {
+        "scene": 10,
+        "start": 99.2,
+        "end": 101.4,
+        "band": "lower",
+        "lines": [
+          "This time, Mateo gets to pour."
+        ]
+      },
+      {
+        "scene": 10,
+        "start": 103.4,
+        "end": 106,
+        "band": "lower",
+        "lines": [
+          "Liv sends the app to next week’s host."
+        ]
+      },
+      {
+        "scene": 10,
+        "start": 108,
+        "end": 116,
+        "band": "end card only",
+        "lines": [
+          "Build it. Launch it.",
+          "All with HANS Society."
+        ]
+      }
+    ]
+  }
+}

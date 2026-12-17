@@ -1,0 +1,26 @@
+{
+  "number": 2,
+  "start": 8,
+  "end": 21,
+  "background": "#071027",
+  "layers": [],
+  "landscapeLayers": [],
+  "captions": [
+    [
+      9,
+      14.4,
+      "At Mateo’s last picnic, there were three bags of ice and a jug of lemonade."
+    ],
+    [
+      14.9,
+      16.5,
+      "Know what was missing?"
+    ],
+    [
+      17.1,
+      18.3,
+      "A single cup."
+    ]
+  ],
+  "sound": []
+}

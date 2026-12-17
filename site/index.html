@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HANS film review</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;text-align:center;background:#02050d;color:#eef4ff;font:15px/1.4 'Space Grotesk',sans-serif}
+  main{padding:12px 0 24px;width:min(94%,960px);margin:auto}
+  canvas{display:block;margin:auto;max-height:max(160px,100dvh - 218px);max-width:100%;height:auto;width:auto;border-radius:12px}
+  section{display:flex;align-items:center;gap:12px;margin:12px auto;width:min(100%,600px)}
+  button{font:inherit;font-weight:bold;color:#071027;background:#cfe3ff;border:0;border-radius:30px;
+    padding:0 14px;min-width:74px;min-height:44px;cursor:pointer}
+  #layouts{margin:0 auto 12px;background:#10213e;border-radius:30px;padding:3px;width:fit-content}
+  button[aria-pressed="false"]{color:#cfe3ff;background:none}
+  button:focus-visible{outline:2px solid #6eaaff;outline-offset:3px}
+  input{flex:1;min-width:40px;accent-color:#62a0ff}
+  output{font-variant-numeric:tabular-nums}
+  p{margin:8px auto;color:#b3c4e2}
+  code{display:block;overflow-wrap:anywhere;user-select:all;color:#94c3ff}
+</style>
+<main>
+  <div id="layouts" role="group" aria-label="Film layout" hidden>
+    <button data-layout="portrait">Portrait</button>
+    <button data-layout="landscape">Landscape</button>
+  </div>
+  <canvas width="1080" height="1920" aria-label="Film preview"></canvas>
+  <section>
+    <button id="play" disabled>Play</button>
+    <input aria-label="Frame" type="range" min="0" max="0" value="0" disabled>
+    <output></output>
+  </section>
+  <p id="cue"></p>
+  <p id="status" role="status">Loading the local edit…</p>
+  <code></code>
+</main>
+<script type="module" src="player.mjs"></script>
+</html>

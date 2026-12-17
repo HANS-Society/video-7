@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "start": 70,
+  "end": 77,
+  "background": "#071027",
+  "layers": [],
+  "landscapeLayers": [],
+  "captions": [
+    [
+      70.3,
+      71.9,
+      "The test is accepted."
+    ],
+    [
+      72.7,
+      76.4,
+      "The member who checked the app earns a UBAI reward."
+    ]
+  ],
+  "sound": []
+}

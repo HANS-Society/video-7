@@ -1,0 +1,26 @@
+{
+  "number": 5,
+  "start": 43,
+  "end": 56,
+  "background": "#071027",
+  "layers": [],
+  "landscapeLayers": [],
+  "captions": [
+    [
+      43.5,
+      47.3,
+      "Members and their agents put Rosa’s suggestion in the plan."
+    ],
+    [
+      47.7,
+      50.8,
+      "Mateo checks both screens before he approves it."
+    ],
+    [
+      51.3,
+      53.7,
+      "The community votes to build it."
+    ]
+  ],
+  "sound": []
+}

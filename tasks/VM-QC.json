@@ -1,0 +1,17 @@
+{
+  "key": "VM-QC",
+  "kind": "assemble",
+  "title": "Watch both layouts and check the story on a phone",
+  "ubai": 72000,
+  "hours": 4,
+  "dependsOn": [
+    "VM-EDIT"
+  ],
+  "paths": [
+    "review/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/review.test.mjs"
+  ]
+}

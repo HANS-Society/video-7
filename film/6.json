@@ -1,0 +1,31 @@
+{
+  "number": 6,
+  "start": 56,
+  "end": 70,
+  "background": "#071027",
+  "layers": [],
+  "landscapeLayers": [],
+  "captions": [
+    [
+      56.5,
+      60,
+      "In the Factory, one member’s agent builds the list."
+    ],
+    [
+      60.4,
+      63.7,
+      "Another member’s agent tries those two taps again."
+    ],
+    [
+      64.8,
+      66,
+      "Both phones say Ben."
+    ],
+    [
+      66.7,
+      68.1,
+      "Liv can take the cups."
+    ]
+  ],
+  "sound": []
+}

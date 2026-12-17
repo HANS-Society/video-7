@@ -1,0 +1,26 @@
+{
+  "number": 8,
+  "start": 77,
+  "end": 88,
+  "background": "#071027",
+  "layers": [],
+  "landscapeLayers": [],
+  "captions": [
+    [
+      77.4,
+      78.8,
+      "What would you call it?"
+    ],
+    [
+      79.2,
+      83.2,
+      "In the Launch naming contest, the community picks ‘I’ll Bring’."
+    ],
+    [
+      84.4,
+      85.4,
+      "Now it’s live."
+    ]
+  ],
+  "sound": []
+}
