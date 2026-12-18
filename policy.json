@@ -31,7 +31,7 @@
   "publicTests": {
     "tests/public/edit.test.mjs": {
       "tests": 2,
-      "sha256": "2e9c038d26fc712986db4fd23db3a4f64d3ec90b9d44bfe4bff9a91f2874ed64"
+      "sha256": "e6fad13379ac22bdb27f8a660e638243a2fc63c5f2476e9bb360a71c9e7dc4f1"
     },
     "tests/public/review.test.mjs": {
       "tests": 1,
