@@ -100,11 +100,65 @@ export function displayCues(source, scene, layout) {
     .map(r => [time(r.start), time(r.end), r.lines.join('\n'), r.band]);
 }
 
+// One pair of cues serves both layouts. The player owns the artwork and draws
+// it above the scene, so a transform, mask or later layer cannot hide it.
+function checkTitles(film, source, views) {
+  const { studio } = source;
+  const first = film.filter(s => s.opening !== undefined);
+  const last = film.filter(s => s.closing !== undefined);
+  requireThat(first.length === 1 && last.length === 1, 'Place one Studio opening and one closing in the film');
+  const open = first[0].opening, close = last[0].closing, duration = film.at(-1).end;
+  const line = s => words(s) && s === s.trim() && !/[\r\n]/.test(s);
+  const product = studio.product.toLowerCase();
+  requireThat(only(open, ['start', 'end', 'title', 'position']) && line(open.title)
+    && (!product || (' ' + open.title.toLowerCase() + ' ').includes(' ' + product + ' '))
+    && ['top', 'center', 'rise'].includes(open.position)
+    && interval(open.start, first[0]) && Number.isFinite(open.end) && open.end - open.start >= Math.min(1.5, duration / 3),
+  'Give the Studio opening the approved product name and at least 1.5 seconds in view');
+  requireThat(only(close, ['start', 'credit', 'action', 'address', 'fade']) && close.credit === studio.credit
+    && interval(close.start, last[0]) && close.start >= open.end, 'Use the approved Studio credit after the introduction');
+  const action = close.action !== undefined || close.address !== undefined;
+  requireThat(studio.ending === 'approved' || action === (studio.ending !== 'credit'),
+    'Keep the agreed ending, including whether it has an invitation');
+  if (action) {
+    requireThat(line(close.action) && (!studio.action || close.action === studio.action)
+      && line(close.address) && !/\s/.test(close.address)
+      && (!studio.address || close.address === studio.address), 'Use the approved action and exact address');
+  }
+  const fade = close.fade ?? 0;
+  requireThat(Number.isFinite(fade) && fade >= 0 && (!action || !fade), 'Only a credit-only film can fade to black');
+  if (studio.still) {
+    const still = studio.still;
+    requireThat(open.title === studio.product && open.position === 'top' &&
+      first[0].number === still.reveal && open.end <= first[0].end &&
+      open.end - open.start + 1e-6 >= still.visibility, 'Keep the full timed product reveal inside its signed scene');
+    requireThat(last[0] === film.at(-1) && !fade && Math.abs(duration - close.start - still.hold) < 1e-6,
+      'Keep the full signed hold through the last frame');
+    requireThat(views.every(view => film.every(scene => displayCues(source, scene, view.name).every(
+      ([a, b, , band]) => b <= close.start && !(band === 'upper' && a < open.end && b > open.start)
+    ))), 'Keep the title and still invitation clear of visible captions');
+    const spoken = last[0].captions;
+    requireThat(spoken.filter(([a]) => a >= close.start).map(([, , word]) => word.replaceAll('\n', ' ')).join(' ') === close.action,
+      'Time the signed last words over the invitation');
+  }
+  if (fade) {
+    const clear = views.every(view => film.every(scene =>
+      displayCues(source, scene, view.name).every(([, end]) => end <= duration - fade)));
+    requireThat(clear, 'Finish the last visible caption before the fade to black');
+  }
+  // A signed short can be as little as one second. Share the available
+  // frames between the two titles without extending the member’s cut.
+  requireThat(duration - close.start - fade + 1e-6 >= Math.min(action ? 3 : 2, duration * 2 / 3),
+    'Allow 2 seconds for a credit or 3 with an invitation');
+}
+
 export function checkFilm(film, source) {
   if (source.displays) checkDisplays(source);
   requireThat(Array.isArray(film) && film.length === source.scenes.length, 'Include every signed scene');
   const views = layouts(source.format);
   const fields = ['number', 'start', 'end', 'background', 'captions', 'sound', ...views.map((v) => v.layers)];
+  if (source.studio) fields.push('opening', 'closing');
+  if (source.studio?.paper) fields.push('shot');
   let cut = 0;
   for (const [i, scene] of film.entries()) {
     const original = source.scenes[i];
@@ -113,6 +167,16 @@ export function checkFilm(film, source) {
       && (source.displays || !original.cut || (scene.start === original.cut[0] && scene.end === original.cut[1])),
     'Check the signed cut into and out of scene ' + (i + 1));
     cut = scene.end;
+    const plate = source.studio?.paper?.find(item => item.scene === i + 1);
+    if (plate) {
+      const range = scene.shot;
+      requireThat(numbers(range, 2) && range[0] >= scene.start && range[1] <= scene.end &&
+        range[1] - range[0] + 1e-6 >= plate.end - plate.start, 'Keep the full Studio shot in scene ' + (i + 1));
+      if (i === 0) requireThat(range[0] === 0, 'Open on Liv and the ice');
+      if (scene.opening) requireThat(range[0] === scene.opening.start && range[1] === scene.opening.end &&
+        Math.abs(range[1] - range[0] - (plate.end - plate.start)) < 1e-6, 'Move the pen and title together');
+      if (scene.closing) requireThat(range[1] <= scene.closing.start, 'Keep the pour clear of the invitation');
+    } else requireThat(scene.shot === undefined, 'A Studio shot belongs only in its approved scene');
     requireThat(color(scene.background), 'Include a backdrop');
     for (const { name, layers } of views) {
       requireThat(Array.isArray(scene[layers]), 'Include ' + name + ' layers in scene ' + scene.number);
@@ -122,7 +186,9 @@ export function checkFilm(film, source) {
       for (const row of source.displays?.[name] ?? []) {
         if (row.scene !== scene.number || row.band !== 'end card only') continue;
         const texts = nodes => nodes.flatMap(node => node.group ? texts(node.group) : node.text ?? []);
-        requireThat(texts(scene[layers]).join(' ').includes(row.lines.join(' ')), 'Keep the approved invitation in the ' + name + ' end card');
+        const card = film.find(s => s.closing)?.closing;
+        const shown = card ? [card.action, card.address] : texts(scene[layers]);
+        requireThat(shown.join(' ').includes(row.lines.join(' ')), 'Keep the approved invitation in the ' + name + ' end card');
       }
     }
     cueSheet(scene.captions, scene, true);
@@ -133,6 +199,7 @@ export function checkFilm(film, source) {
       (source.displays ? 'Keep the signed words in scene ' : 'Keep the signed caption text and timing in scene ') + scene.number);
   }
   requireThat(cut >= source.min && cut <= source.max, 'Check the total duration');
+  if (source.studio) checkTitles(film, source, views);
   if (views.length > 1) requireThat(film.some((s) => JSON.stringify(s.layers) !== JSON.stringify(s.landscapeLayers)),
     'Compose a separate landscape layout');
   return cut;
@@ -142,6 +209,7 @@ export function checkFilm(film, source) {
 export async function cutId(film, source) {
   const data = source.format === undefined ? [source.commit, film] : [source.commit, source.format, film];
   if (source.displays) data.push(source.scenes, source.displays);
+  if (source.studio) data.push(source.studio);
   const bytes = new TextEncoder().encode(JSON.stringify(data));
   const hash = await crypto.subtle.digest('SHA-256', bytes);
   return Array.from(new Uint8Array(hash), (n) => n.toString(16).padStart(2, '0')).join('');
@@ -163,6 +231,20 @@ export async function checkReview(review, film, source) {
       'Include a landscape check in scene ' + (i + 1));
     seen.add(note.saw.trim());
   });
+  if (source.studio && review.verdict === 'ready') {
+    const open = film.find(s => s.opening).opening;
+    const close = film.find(s => s.closing).closing;
+    const finish = film.at(-1).end - (close.fade ?? 0);
+    const pad = Math.min(0.35, (open.end - open.start) * 0.25);
+    // A single shot can contain both cues. Keep its one note for the credit
+    // only when there is no earlier shot showing the readable product name.
+    if (open.start + pad < film.at(-1).start && finish > film.at(-1).start) {
+      requireThat(review.notes.some(n => n.at >= open.start + pad && n.at < open.end - pad),
+        'Time one note while the product name is readable');
+    }
+    const hold = close.start + Math.min(1.2, (finish - close.start) * 0.35);
+    requireThat(review.notes.some(n => n.at >= hold && n.at < finish), 'Time a note while the Studio credit is readable');
+  }
   requireThat(Array.isArray(review.corrections) && review.corrections.every((fix) => Number.isFinite(fix?.at)
     && fix.at >= 0 && fix.at < film.at(-1).end && words(fix.change))
     && (review.verdict === 'ready') === (review.corrections.length === 0),

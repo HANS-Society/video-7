@@ -12,17 +12,22 @@ test('The cut contains only the numbered scenes, with motion and timed captions 
   checkFilm(paths.map((name) => read('film/' + name)), source);
 });
 
-test('The approved test carries the official UBAI coin and the last card carries the address and credit', () => {
-  const flatten = layers => layers.flatMap(node => node.group ? flatten(node.group) : [node]);
-  const coin = flatten([read('design/ubai-token.json')]).map(node => node.path);
-  assert.equal(coin.length, 7);
-  for (const field of ['layers', 'landscapeLayers']) {
-    const emblem = read('design/hans-mark.json').path;
-    assert.ok(flatten(read('film/2.json')[field]).some(n => n.path === emblem), 'Keep the HANS emblem when the agent joins');
-    const reward = flatten(read('film/7.json')[field]);
-    assert.ok(coin.every(path => reward.some(n => n.path === path)), 'Keep the supplied UBAI symbol and badge in scene 7');
-    const end = flatten(read('film/10.json')[field]);
-    assert.ok(end.some(n => n.path === emblem), 'Keep the HANS emblem');
-    assert.ok(['www.joinhans.io', 'A HANS Society film'].every(line => end.some(n => n.text === line)));
+test('One supplied coin on the approved test sheet in both layouts', () => {
+  const flat = layers => layers.flatMap(layer => layer.group ? flat(layer.group) : [layer]);
+  const frames = read('source/edit.json').scenes.map((_,i) => read('film/' + (i + 1) + '.json'));
+  for (const [field, dir] of [['layers', ''], ['landscapeLayers', 'landscape/']]) {
+    const coin = flat([read('design/' + dir + 'ubai-token.json')]);
+    assert.equal(coin.length, 7);
+    for (const [i, scene] of frames.entries()) {
+      const layers = flat(scene[field]);
+      for (const part of coin) {
+        const matches = layers.filter(l => l.path === part.path);
+        assert.equal(matches.length, i === 6 ? 1 : 0, 'Keep exactly one complete UBAI coin in scene 7 only');
+        for (const layer of matches) {
+          assert.equal(layer.fill, part.fill);
+          assert.equal(layer.stroke, part.stroke);
+        }
+      }
+    }
   }
 });

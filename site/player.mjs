@@ -98,6 +98,7 @@ async function start() {
     }));
     captions.set(layout, { font, byScene, spacing });
   }
+  const titles = source.studio ? await (await import('./studio.mjs')).prepareTitles(film, local, views, captions) : null;
 
   function renderFrame(frame) {
     if (!Number.isInteger(frame) || frame < 0 || frame >= frames) throw new RangeError('Frame outside the film');
@@ -106,6 +107,7 @@ async function start() {
     ctx.fillStyle = scene.background;
     ctx.fillRect(0, 0, view.width, view.height);
     for (const layer of scene[view.layers]) paint(layer, at);
+    titles?.(ctx, view, at);
     const active = ([a, b]) => a <= at && at < b;
     const { byScene, spacing } = captions.get(view);
     for (const { cue, lines, y } of byScene.get(scene)) {

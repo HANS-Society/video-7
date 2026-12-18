@@ -178,10 +178,13 @@ function maskCode(text) {
     }
     return /[(,=:[!&|?{;*%<>~^]/.test(last);
   };
-  const braceKind = () => {
+  const braceKind = (at) => {
     if (!last || last === ';' || last === '{' || last === '}') return 'block';  // a statement starts here
     if (last === ')') return closedParen ? 'block' : 'unclear';                 // if (…) { or function f() {
     if (last === '>' && text[lastAt - 1] === '=') return 'block';              // an arrow function's body
+    // A line break, even in a comment, ends the operand of a restricted production.
+    // Let the usual ambiguity check handle a slash after the closing brace.
+    if ((word === 'return' || word === 'yield') && isWord() && /[\r\n\u2028\u2029]/.test(text.slice(lastAt + 1, at))) return 'unclear';
     if (isWord()) return dotWord ? 'unclear' : BLOCK_WORDS.has(word) ? 'block' : REGEX_WORDS.has(word) ? 'object' : 'unclear';
     if (last === '.') return spread() ? 'object' : 'unclear';
     if (last === '+' || last === '-') return run(last) % 2 === 1 ? 'object' : 'unclear';
@@ -203,7 +206,11 @@ function maskCode(text) {
   blank(0, i);
   while (i < text.length) {
     const c = text[i], d = text[i + 1];
-    if (c === '/' && d === '/') { const e = text.indexOf('\n', i); const end = e === -1 ? text.length : e; blank(i, end); i = end; continue; }
+    if (c === '/' && d === '/') {
+      let end = i + 2;
+      while (end < text.length && !/[\r\n\u2028\u2029]/.test(text[end])) end++;
+      blank(i, end); i = end; continue;
+    }
     if (c === '/' && d === '*') { const e = text.indexOf('*/', i + 2); const end = e === -1 ? text.length : e + 2; blank(i, end); i = end; continue; }
     if (c === '\'' || c === '"') {
       let k = i + 1;
@@ -229,7 +236,7 @@ function maskCode(text) {
     if (c === ')') closedParen = parens.pop() ?? '';
     if (c === '{') {
       if (depth.length) depth[depth.length - 1] += 1;
-      braces.push(braceKind());
+      braces.push(braceKind(i));
     }
     if (c === '}') {
       if (depth.length && depth[depth.length - 1] === 0) {   // the end of a template's ${ … }: back into the template's text

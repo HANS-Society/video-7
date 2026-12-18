@@ -766,5 +766,48 @@
         ]
       }
     ]
+  },
+  "studio": {
+    "product": "HANS Society",
+    "credit": "A HANS Society film",
+    "ending": "custom",
+    "address": "www.joinhans.io",
+    "artwork": "fa0a800784f275b2f5b1092705dbb1b2f8956c24e4516c31000ed6560a5d7b89",
+    "action": "Build it. Launch it. All with HANS Society.",
+    "still": {
+      "lines": [
+        "Build it. Launch it.",
+        "All with HANS Society."
+      ],
+      "hold": 8,
+      "reveal": 2,
+      "visibility": 2.6
+    },
+    "paper": [
+      {
+        "scene": 1,
+        "start": 0,
+        "end": 2.4,
+        "label": "Ice"
+      },
+      {
+        "scene": 2,
+        "start": 18.4,
+        "end": 21,
+        "label": "Sketch"
+      },
+      {
+        "scene": 9,
+        "start": 91.4,
+        "end": 94.8,
+        "label": "Glance"
+      },
+      {
+        "scene": 10,
+        "start": 99,
+        "end": 103.2,
+        "label": "Pour"
+      }
+    ]
   }
 }

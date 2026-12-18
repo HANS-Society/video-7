@@ -22,5 +22,15 @@
       "A single cup."
     ]
   ],
-  "sound": []
+  "sound": [],
+  "shot": [
+    18.4,
+    21
+  ],
+  "opening": {
+    "start": 18.4,
+    "end": 21,
+    "title": "HANS Society",
+    "position": "top"
+  }
 }

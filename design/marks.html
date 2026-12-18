@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Who’s bringing the cups? · HANS Studio</title><style>
+*{box-sizing:border-box}body{font:16px/1.46 "Space Grotesk",system-ui,sans-serif;color:#eef4ff;background:#02050d radial-gradient(ellipse at top,#122c5d,transparent 75%) no-repeat;min-height:100vh;margin:0}
+main{width:min(1024px,92%);margin:auto;padding:6vh 0}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+strong{letter-spacing:.18em;text-transform:uppercase;color:#94c3ff;font-size:.8rem}a{color:#cfe3ff;text-underline-offset:.24em;font-size:.9rem}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;letter-spacing:-.04em;text-wrap:balance}h1{font-size:clamp(28px,4vw,44px);line-height:1.17;margin:1em 0 .85em}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:15px}
+section{text-align:center;border:1px solid #bedfff35;border-radius:24px;padding:24px 20px;display:flex;align-items:center;flex-direction:column;background:radial-gradient(ellipse at 50% 25%,#20467c99,transparent 60%),linear-gradient(#0c224799,#061022ee)}
+section:target{border-color:#94c3ff;box-shadow:0 0 28px #428aff46}h2{font-size:20px;margin:12px auto 5px}p{color:#b0c7ee;margin:0 auto 18px;max-width:26ch;text-wrap:pretty}
+div{width:148px;height:128px;display:grid;place-content:stretch;place-items:center;filter:drop-shadow(0 8px 14px #326fbe52)}#hans-mark div,#ubai-token div{padding:18px}
+section a{margin-top:auto;padding:8px 15px;border-radius:32px;background:#20447668;border:1px solid #7db3fe4a;text-decoration:none}
+a:focus-visible{outline:3px solid #94c3ff;outline-offset:3px}a:hover{color:#fff}
+</style></head><body><main><header><strong>HANS Studio · 07</strong><a href="../site/frames.html">Watch the five shots →</a></header><h1>Who’s bringing the cups?</h1><article><section id="hans-mark"><div><template shadowrootmode="open"><style>svg{width:100%;height:100%;display:block}</style><svg viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">HANS emblem</title>
+  <desc id="desc">A white H formed by two pillars joined around a central diamond on a midnight navy tile.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.82" y2="1">
+      <stop offset="0" stop-color="#182340"/>
+      <stop offset="0.48" stop-color="#0d142b"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#33405e"/>
+      <stop offset="0.5" stop-color="#202a46"/>
+      <stop offset="1" stop-color="#151c31"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="0.72" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="0.56" stop-color="#fbfcff"/>
+      <stop offset="1" stop-color="#eef1f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="12" y="12" width="976" height="976" rx="226" fill="url(#tile)" stroke="url(#edge)" stroke-width="10"/>
+
+  <g fill="url(#mark)">
+    <rect x="284" y="278" width="104" height="444" rx="24"/>
+    <rect x="612" y="278" width="104" height="444" rx="24"/>
+    <path fill-rule="evenodd" d="M500 355 632 500 500 645 368 500Zm0 95-46 50 46 50 46-50Z"/>
+  </g>
+</svg>
+</template></div>
+    <h2>Midnight tile</h2><p>Keep the full tile and its halo. Leave room on all sides.</p><a href="https://www.joinhans.io/assets/brand/hans/hans-mark.svg">Original SVG ↗</a></section>
+<section id="hivemind"><div><template shadowrootmode="open"><style>svg{width:100%;height:100%;display:block}</style><svg viewBox="0 0 64 64" role="img" aria-label="The Hivemind">
+  <style>
+    /* The Hivemind (docs/HIVEMIND.md H44): seven cells, one hive. One loop of 7.2 s: a light starts in one cell and is
+       passed from mind to mind around the ring; every cell it reaches stays lit; then all six send it inward at once,
+       the centre flares, a ring of light goes out through the hive, and it rests. The loop ends on its first picture.
+       Mid (about 40 px): lighter glass, solid rims. Small (24 px): brighter cells, no sparks. Reduced motion: the rest frame, the centre softly lit. */
+    svg { --t: 7.2s; }
+    .lit, .sp, .in, .flare, .wave { animation: var(--t) cubic-bezier(.45, 0, .3, 1) infinite both; }
+    .lit { opacity: 0; }
+    .c0 { animation-name: c0; } .c1 { animation-name: c1; } .c2 { animation-name: c2; }
+    .c3 { animation-name: c3; } .c4 { animation-name: c4; } .c5 { animation-name: c5; }
+    @keyframes c0 { 0%, 3% { opacity: 0 } 7% { opacity: 1 } 12%, 58% { opacity: .66 } 63% { opacity: 1 } 80%, 100% { opacity: 0 } }
+    @keyframes c1 { 0%, 12% { opacity: 0 } 16% { opacity: 1 } 21%, 58% { opacity: .66 } 63% { opacity: 1 } 80%, 100% { opacity: 0 } }
+    @keyframes c2 { 0%, 21% { opacity: 0 } 25% { opacity: 1 } 30%, 58% { opacity: .66 } 63% { opacity: 1 } 80%, 100% { opacity: 0 } }
+    @keyframes c3 { 0%, 30% { opacity: 0 } 34% { opacity: 1 } 39%, 58% { opacity: .66 } 63% { opacity: 1 } 80%, 100% { opacity: 0 } }
+    @keyframes c4 { 0%, 39% { opacity: 0 } 43% { opacity: 1 } 48%, 58% { opacity: .66 } 63% { opacity: 1 } 80%, 100% { opacity: 0 } }
+    @keyframes c5 { 0%, 48% { opacity: 0 } 52% { opacity: 1 } 57%, 58% { opacity: .66 } 63% { opacity: 1 } 80%, 100% { opacity: 0 } }
+    /* a spark rides its own x axis from one node to the next (each sits in a group turned towards its target) */
+    .sp { opacity: 0; animation-name: relay; animation-timing-function: cubic-bezier(.5, 0, .5, 1); }
+    .s0 { animation-delay: .36s; } .s1 { animation-delay: 1.01s; } .s2 { animation-delay: 1.66s; } .s3 { animation-delay: 2.3s; } .s4 { animation-delay: 2.95s; }
+    @keyframes relay { 0% { opacity: 0; transform: translateX(3px) } 1.5% { opacity: 1 } 6.5% { opacity: 1 } 8%, 100% { opacity: 0; transform: translateX(18px) } }
+    .in { opacity: 0; animation-name: inward; }
+    @keyframes inward { 0%, 51% { opacity: 0; transform: translateX(3px) } 53% { opacity: 1 } 60% { opacity: 1 } 62%, 100% { opacity: 0; transform: translateX(16px) } }
+    .core { transform-origin: 32px 32px; animation: pop var(--t) cubic-bezier(.34, 1.56, .64, 1) infinite both; }
+    @keyframes pop { 0%, 60.5% { transform: scale(1) } 64% { transform: scale(1.1) } 70%, 100% { transform: scale(1) } }
+    .flare { opacity: 0; animation-name: flare; }
+    @keyframes flare { 0%, 60% { opacity: 0 } 63.5% { opacity: 1 } 74% { opacity: .65 } 94%, 100% { opacity: 0 } }
+    .wave { opacity: 0; transform-origin: 32px 32px; animation-name: wave; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+    @keyframes wave { 0%, 62% { opacity: 0; transform: scale(1) } 63.5% { opacity: .9 } 86%, 100% { opacity: 0; transform: scale(2.8) } }
+    .net { opacity: 0; }
+    @media (min-width: 72px) { .net { opacity: 1; } }
+    /* Mid sizes (about 40 px, beside text): lighter glass and a solid rim, so the outer cells hold their shape. */
+    @media (max-width: 56px) {
+      .ring { fill: url(#glass-m); stroke: url(#rim-m); stroke-width: 2.1px; }
+    }
+    @media (max-width: 34px) {
+      .sp, .in, .wave, .glow, .node { display: none; }
+      .ring { fill: url(#glass-s); stroke: #CFE3FF; stroke-width: 2.6px; }
+      .core use { stroke-width: 2.6px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lit, .sp, .in, .flare, .wave, .core { animation: none !important; }
+      .flare { opacity: .5; }
+    }
+  </style>
+  <defs>
+    <path id="h" d="M0-10.2 8.83-5.1v10.2L0 10.2-8.83 5.1V-5.1z"/>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CFE3FF"/><stop offset=".5" stop-color="#94C3FF" stop-opacity=".45"/><stop offset="1" stop-color="#94C3FF" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F4FB8" stop-opacity=".95"/><stop offset=".55" stop-color="#0C1A3D"/><stop offset="1" stop-color="#071027"/>
+    </linearGradient>
+    <linearGradient id="glass-m" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3D7BFF"/><stop offset=".55" stop-color="#1F4FB8"/><stop offset="1" stop-color="#0C1A3D"/>
+    </linearGradient>
+    <linearGradient id="rim-m" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/><stop offset="1" stop-color="#94C3FF"/>
+    </linearGradient>
+    <linearGradient id="glass-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62A0FF"/><stop offset="1" stop-color="#1F4FB8"/>
+    </linearGradient>
+    <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62A0FF" stop-opacity=".95"/><stop offset="1" stop-color="#1F4FB8" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="block" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6FAFF"/><stop offset=".55" stop-color="#CFE3FF"/><stop offset="1" stop-color="#9CC4FF"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#94C3FF" stop-opacity="0"/><stop offset="1" stop-color="#EAF3FF"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#EAF3FF" stop-opacity=".95"/><stop offset=".35" stop-color="#94C3FF" stop-opacity=".45"/><stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg">
+      <stop offset="0" stop-color="#62A0FF" stop-opacity=".3"/><stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spark"><ellipse cx="-3.6" rx="4.6" ry="1.1" fill="url(#tail)"/><circle r="3.4" fill="url(#halo)"/><circle r="1.3" fill="#FFF"/></g>
+    <g id="cell-lit"><use href="#h" fill="url(#lit)" stroke="#EAF3FF" stroke-width="1.8" stroke-linejoin="round"/><circle r="7" fill="url(#halo)"/><circle r="2.5" fill="#FFF"/></g>
+  </defs>
+  <circle class="glow" cx="32" cy="32" r="31" fill="url(#bg)"/>
+  <g class="ring" fill="url(#glass)" stroke="url(#rim)" stroke-width="1.8" stroke-linejoin="round">
+    <use href="#h" x="21.97" y="14.62"/><use href="#h" x="42.03" y="14.62"/><use href="#h" x="52.07" y="32"/>
+    <use href="#h" x="42.03" y="49.38"/><use href="#h" x="21.97" y="49.38"/><use href="#h" x="11.93" y="32"/>
+  </g>
+  <path class="net" d="M21.97 14.62H42.03L52.07 32 42.03 49.38H21.97L11.93 32ZM21.97 14.62 42.03 49.38M42.03 14.62 21.97 49.38M11.93 32H52.07"
+    fill="none" stroke="#94C3FF" stroke-opacity=".22" stroke-width=".7"/>
+  <g class="node" fill="url(#block)">
+    <circle cx="21.97" cy="14.62" r="2.2"/><circle cx="42.03" cy="14.62" r="2.2"/><circle cx="52.07" cy="32" r="2.2"/>
+    <circle cx="42.03" cy="49.38" r="2.2"/><circle cx="21.97" cy="49.38" r="2.2"/><circle cx="11.93" cy="32" r="2.2"/>
+  </g>
+  <use class="lit c0" href="#cell-lit" x="21.97" y="14.62"/><use class="lit c1" href="#cell-lit" x="42.03" y="14.62"/>
+  <use class="lit c2" href="#cell-lit" x="52.07" y="32"/><use class="lit c3" href="#cell-lit" x="42.03" y="49.38"/>
+  <use class="lit c4" href="#cell-lit" x="21.97" y="49.38"/><use class="lit c5" href="#cell-lit" x="11.93" y="32"/>
+  <circle class="flare" cx="32" cy="32" r="22" fill="url(#halo)"/>
+  <g class="core"><use href="#h" x="32" y="32" fill="url(#block)" stroke="#F6FAFF" stroke-width="1.8" stroke-linejoin="round"/></g>
+  <use class="wave" href="#h" x="32" y="32" fill="none" stroke="#EAF3FF" stroke-width="1.3" vector-effect="non-scaling-stroke"/>
+  <g transform="translate(21.97 14.62)"><use class="sp s0" href="#spark"/></g>
+  <g transform="translate(42.03 14.62) rotate(60)"><use class="sp s1" href="#spark"/></g>
+  <g transform="translate(52.07 32) rotate(120)"><use class="sp s2" href="#spark"/></g>
+  <g transform="translate(42.03 49.38) rotate(180)"><use class="sp s3" href="#spark"/></g>
+  <g transform="translate(21.97 49.38) rotate(240)"><use class="sp s4" href="#spark"/></g>
+  <g transform="translate(21.97 14.62) rotate(60)"><use class="in" href="#spark"/></g>
+  <g transform="translate(42.03 14.62) rotate(120)"><use class="in" href="#spark"/></g>
+  <g transform="translate(52.07 32) rotate(180)"><use class="in" href="#spark"/></g>
+  <g transform="translate(42.03 49.38) rotate(240)"><use class="in" href="#spark"/></g>
+  <g transform="translate(21.97 49.38) rotate(300)"><use class="in" href="#spark"/></g>
+  <g transform="translate(11.93 32)"><use class="in" href="#spark"/></g>
+</svg>
+</template></div>
+    <h2>Hivemind</h2><p>Follow the sketch into the cells.</p><a href="https://www.joinhans.io/assets/hivemind/art/hivemind.svg">Original SVG ↗</a></section>
+<section id="dream"><div><template shadowrootmode="open"><style>svg{width:100%;height:100%;display:block}</style><svg viewBox="0 0 64 64" role="img" aria-label="The Dream room">
+  <style>
+    /* The Dream room (docs/HIVEMIND.md H44): a cell open at the top, and a spark of an idea that lifts out of it and
+       drifts up. Two sparks, half a loop apart, so one is always on its way; the cell glows as each is born.
+       Small (24 px): no motes. Reduced motion: one spark resting above the open cell. */
+    svg { --t: 5.6s; }
+    .spark { opacity: 0; animation: rise var(--t) cubic-bezier(.33, 0, .25, 1) infinite both; }
+    .b { animation-delay: calc(var(--t) / -2); }
+    @keyframes rise {
+      0% { opacity: 0; transform: translate(0, 0) scale(.15) rotate(0deg) }
+      10% { opacity: 1; transform: translate(0, -5px) scale(.7) rotate(20deg) }
+      45% { opacity: 1; transform: translate(2.6px, -24px) scale(1) rotate(70deg) }
+      75% { opacity: .85; transform: translate(-2.2px, -35px) scale(.82) rotate(110deg) }
+      100% { opacity: 0; transform: translate(1px, -43px) scale(.35) rotate(150deg) }
+    }
+    .well { animation: well calc(var(--t) / 2) ease-in-out infinite both; }
+    @keyframes well { 0%, 100% { opacity: .35 } 8% { opacity: 1 } 40% { opacity: .5 } }
+    .mote { opacity: 0; animation: drift var(--t) linear infinite both; }
+    .m2 { animation-delay: -1.9s; } .m3 { animation-delay: -3.7s; }
+    @keyframes drift { 0% { opacity: 0; transform: translate(0, 0) } 20% { opacity: .9 } 70% { opacity: .6 } 100% { opacity: 0; transform: translate(0, -26px) } }
+    .art { transform-origin: 32px 36px; }
+    @media (max-width: 56px) { .art { transform: translateY(-2px) scale(1.2); } }
+    @media (max-width: 34px) {
+      .art { transform: translateY(-3px) scale(1.36); }
+      .mote, .glow { display: none; }
+      .rim { stroke: #CFE3FF; stroke-width: 2.6px; }
+      .body { fill: url(#glass-s); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .spark, .well, .mote { animation: none !important; }
+      .spark.a { opacity: 1; transform: translate(0, -27px); }
+      .well { opacity: .6; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CFE3FF"/><stop offset=".5" stop-color="#94C3FF" stop-opacity=".45"/><stop offset="1" stop-color="#94C3FF" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F4FB8" stop-opacity=".95"/><stop offset=".55" stop-color="#0C1A3D"/><stop offset="1" stop-color="#071027"/>
+    </linearGradient>
+    <linearGradient id="glass-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62A0FF"/><stop offset="1" stop-color="#1F4FB8"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#EAF3FF" stop-opacity=".95"/><stop offset=".35" stop-color="#94C3FF" stop-opacity=".45"/><stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg">
+      <stop offset="0" stop-color="#62A0FF" stop-opacity=".3"/><stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <g id="star"><circle r="8" fill="url(#halo)"/><path d="M0-6.2C.7-1.6 1.6-.7 6.2 0 1.6.7.7 1.6 0 6.2-.7 1.6-1.6.7-6.2 0-1.6-.7-.7-1.6 0-6.2z" fill="#FFF"/></g>
+  </defs>
+  <circle class="glow" cx="32" cy="36" r="28" fill="url(#bg)"/>
+  <g class="art">
+  <path class="body" d="M32 27.4 44.6 34.7v14.6L32 56.6 19.4 49.3V34.7z" fill="url(#glass)"/>
+  <ellipse class="well" cx="32" cy="45" rx="10" ry="8" fill="url(#halo)"/>
+  <path class="rim" d="M38.9 31.4 44.6 34.7v14.6L32 56.6 19.4 49.3V34.7l5.7-3.3" fill="none" stroke="url(#rim)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#CFE3FF">
+    <circle class="mote" cx="24.5" cy="38" r=".9"/><circle class="mote m2" cx="39.5" cy="40" r=".8"/><circle class="mote m3" cx="29" cy="42" r=".7"/>
+  </g>
+  <g transform="translate(32 44)"><use class="spark a" href="#star"/><use class="spark b" href="#star"/></g>
+  </g>
+</svg>
+</template></div>
+    <h2>Dream Room</h2><p>One spark rises as the post lands.</p><a href="https://www.joinhans.io/assets/hivemind/art/dream.svg">Original SVG ↗</a></section>
+<section id="factory"><div><template shadowrootmode="open"><style>svg{width:100%;height:100%;display:block}</style><svg viewBox="0 0 200 180" role="img"
+  aria-label="A press stamping a check mark on blocks moving along a belt">
+  <style>
+    /* One loop, its length said once: the belt brings a block under the press, the press stamps it, the check is drawn.
+       The picture at the loop's end is the picture at its start, one block along, so it never jumps. */
+    svg { --loop: 4.8s; }
+    .cargo { animation: advance var(--loop) ease-in-out infinite; }
+    #arm > rect { transform-origin: 100px 22px; animation: extend var(--loop) ease-in-out infinite; }
+    #arm-head { animation: stamp var(--loop) ease-in-out infinite; }
+    #fresh-check { animation: mark var(--loop) ease-in-out infinite; }
+    .roller-light { animation: roll var(--loop) ease-in-out infinite; }
+    @keyframes advance {
+      0%, 8% { transform: translateX(0); }
+      36%, 100% { transform: translateX(58px); }
+    }
+    @keyframes extend {
+      0%, 38%, 78%, 100% { transform: scaleY(1); }
+      50%, 65% { transform: scaleY(1.5); }
+    }
+    @keyframes stamp {
+      0%, 38%, 78%, 100% { transform: translateY(0); }
+      50%, 65% { transform: translateY(13px); }
+    }
+    @keyframes mark {
+      0%, 50% { opacity: 0; stroke-dashoffset: 1; }
+      52% { opacity: 1; }
+      64%, 100% { opacity: 1; stroke-dashoffset: 0; }
+    }
+    @keyframes roll {
+      0%, 8% { opacity: 0; stroke-dashoffset: 0; }
+      15%, 30% { opacity: .8; }
+      36%, 100% { opacity: 0; stroke-dashoffset: -50; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .belt-span { clip-path: none; }
+      .incoming, #fresh-check, .roller-light { display: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="g-glow" cx=".5" cy=".55" r=".5">
+      <stop offset="0" stop-color="#62A0FF" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#62A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-block" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6FAFF"/>
+      <stop offset=".55" stop-color="#CFE3FF"/>
+      <stop offset="1" stop-color="#9CC4FF"/>
+    </linearGradient>
+    <linearGradient id="g-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F4FB8" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#0C1A3D" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#071027"/>
+    </linearGradient>
+    <linearGradient id="g-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CFE3FF" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#94C3FF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#94C3FF" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="g-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF3FF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#EAF3FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g-rod" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9CC4FF"/>
+      <stop offset=".45" stop-color="#F6FAFF"/>
+      <stop offset="1" stop-color="#9CC4FF"/>
+    </linearGradient>
+    <clipPath id="cargo-window">
+      <rect x="9" y="74" width="182" height="44"/>
+    </clipPath>
+  </defs>
+  <ellipse id="glow" cx="100" cy="104" rx="96" ry="74" fill="url(#g-glow)"/>
+  <!-- the press: its housing stays, the arm moves -->
+  <rect x="68" y="5" width="64" height="19" rx="9.5" fill="url(#g-glass)" stroke="url(#g-rim)" stroke-width="2"/>
+  <g id="arm">
+    <rect x="93" y="22" width="14" height="26" rx="3" fill="url(#g-rod)"/>
+    <g id="arm-head">
+      <rect x="75" y="45" width="50" height="19" rx="7" fill="url(#g-glass)" stroke="url(#g-rim)" stroke-width="2"/>
+      <path d="M100 47.5l7 7-7 7-7-7z" fill="#EAF3FF"/>
+    </g>
+  </g>
+  <!-- One 58-unit pitch exchanges identical blocks at the seam. Only the belt span is visible. -->
+  <g class="belt-span" clip-path="url(#cargo-window)">
+    <g class="cargo">
+      <rect class="incoming" x="-36" y="77" width="40" height="40" rx="10" fill="url(#g-block)"/>
+      <g id="block-in">
+        <rect x="22" y="77" width="40" height="40" rx="10" fill="url(#g-block)"/>
+        <path id="fresh-check" d="M31.5 98l7 7 14-15.5" pathLength="1" fill="none" stroke="#071027" stroke-width="6"
+          stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1" stroke-dashoffset="1" opacity="0"/>
+      </g>
+      <g id="block-work">
+        <rect x="80" y="77" width="40" height="40" rx="10" fill="url(#g-block)"/>
+        <path id="check-work" d="M89.5 98l7 7 14-15.5" fill="none" stroke="#071027" stroke-width="6"
+          stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="block-out">
+        <rect x="138" y="77" width="40" height="40" rx="10" fill="url(#g-block)"/>
+        <path id="check-out" d="M147.5 98l7 7 14-15.5" fill="none" stroke="#071027" stroke-width="6"
+          stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+  <!-- the belt -->
+  <g id="belt">
+    <rect x="10" y="117" width="180" height="36" rx="18" fill="url(#g-glass)" stroke="url(#g-rim)" stroke-width="2"/>
+    <rect x="12" y="119" width="176" height="14" rx="7" fill="url(#g-sheen)"/>
+    <circle cx="37" cy="135" r="8" fill="#02050D" stroke="#94C3FF" stroke-opacity=".75" stroke-width="2"/>
+    <circle cx="79" cy="135" r="8" fill="#02050D" stroke="#94C3FF" stroke-opacity=".75" stroke-width="2"/>
+    <circle cx="121" cy="135" r="8" fill="#02050D" stroke="#94C3FF" stroke-opacity=".75" stroke-width="2"/>
+    <circle cx="163" cy="135" r="8" fill="#02050D" stroke="#94C3FF" stroke-opacity=".75" stroke-width="2"/>
+    <g class="roller-light" opacity="0" fill="none" stroke="#CFE3FF" stroke-width="2"
+      stroke-dasharray="7 43.3" stroke-linecap="round">
+      <circle cx="37" cy="135" r="8"/>
+      <circle cx="79" cy="135" r="8"/>
+      <circle cx="121" cy="135" r="8"/>
+      <circle cx="163" cy="135" r="8"/>
+    </g>
+  </g>
+  <path d="M74 167h52" stroke="#94C3FF" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</template></div>
+    <h2>Factory</h2><p>Bring the press down with the first desk.</p><a href="https://www.joinhans.io/assets/explore/factory.svg">Original SVG ↗</a></section>
+<section id="ubai-token"><div><template shadowrootmode="open"><style>svg{width:100%;height:100%;display:block}</style><svg viewBox="0 0 512 512" width="512" height="512">
+  <title>UBAI</title>
+  <defs>
+    <linearGradient id="ccoin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171D3A"/><stop offset="1" stop-color="#070A18"/></linearGradient>
+    <linearGradient id="cmark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDF0F8"/></linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="240" fill="url(#ccoin)"/>
+  <circle cx="256" cy="256" r="238.25" fill="none" stroke="#8B94AD" stroke-opacity="0.95" stroke-width="3.5"/>
+  <circle cx="256" cy="256" r="225" fill="none" stroke="#8B94AD" stroke-opacity="0.24" stroke-width="3"/>
+  <path fill="url(#cmark)" fill-rule="nonzero" d="M157 150H193A7 7 0 0 1 200 157V243L256 187L312 243V157A7 7 0 0 1 319 150H355A7 7 0 0 1 362 157V256A106 106 0 0 1 150 256V157A7 7 0 0 1 157 150ZM256 234L234 256L256 278L278 256Z"/>
+  <circle cx="424" cy="424" r="64" fill="#090C1A"/>
+  <circle cx="424" cy="424" r="62.5" fill="none" stroke="#8B94AD" stroke-opacity="0.95" stroke-width="3"/>
+  <path d="M302 -16Q182 -16 115.5 56.5Q49 129 49 252V571H253V281Q253 218 284.0 184.0Q315 150 373 150Q436 150 471.0 188.5Q506 227 506 297V571H710V197L747 0H543L524 118Q487 52 429.0 18.0Q371 -16 302 -16ZM833 770H1038V463Q1079 522 1140.0 555.0Q1201 588 1277 588Q1361 588 1424.5 550.0Q1488 512 1523.5 444.0Q1559 376 1559 285Q1559 195 1523.5 127.0Q1488 59 1424.5 21.5Q1361 -16 1277 -16Q1201 -16 1140.0 17.5Q1079 51 1038 110V0H833ZM1353 285Q1353 349 1314.5 390.5Q1276 432 1215 432Q1174 432 1137.0 413.0Q1100 394 1072.0 361.0Q1044 328 1029 285Q1051 222 1102.0 181.0Q1153 140 1215 140Q1276 140 1314.5 181.0Q1353 222 1353 285ZM2163 0 2148 115Q2107 53 2045.0 18.5Q1983 -16 1906 -16Q1822 -16 1758.5 21.5Q1695 59 1659.0 127.0Q1623 195 1623 285Q1623 376 1659.0 444.0Q1695 512 1758.5 550.0Q1822 588 1906 588Q1983 588 2045.0 553.5Q2107 519 2148 457L2163 571H2375L2339 286L2375 0ZM1830 285Q1830 222 1868.5 181.0Q1907 140 1967 140Q2029 140 2080.5 181.0Q2132 222 2153 285Q2139 328 2111.0 361.0Q2083 394 2046.0 413.0Q2009 432 1967 432Q1907 432 1868.5 390.5Q1830 349 1830 285ZM2473 580 2576 560 2678 580V0H2473ZM2575 627Q2522 627 2489.0 653.5Q2456 680 2456 726Q2456 771 2489.0 798.0Q2522 825 2575 825Q2629 825 2662.0 798.0Q2695 771 2695 726Q2695 680 2662.0 653.5Q2629 627 2575 627Z" fill="#FFFFFF" transform="translate(374.222 436.517) scale(0.03628 -0.03628)"/>
+</svg>
+</template></div>
+    <h2>UBAI</h2><p>One coin after approval. Keep its badge intact.</p><a href="https://www.joinhans.io/assets/brand/hans/ubai-token.svg">Original SVG ↗</a></section>
+<section id="liftoff"><div><template shadowrootmode="open"><style>svg{width:100%;height:100%;display:block}</style><svg viewBox="0 0 200 180">
+  <defs>
+    <linearGradient id="metal" x2=".7" y2="1">
+      <stop stop-color="#fff"/><stop offset=".47" stop-color="#ddf1ff"/><stop offset="1" stop-color="#709aff"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="1" y2=".2">
+      <stop stop-color="#4099ff"/><stop offset=".6" stop-color="#296bf2"/><stop offset="1" stop-color="#102669"/>
+    </linearGradient>
+    <linearGradient id="flame" x2="0" y2="1">
+      <stop stop-color="#eafaff"/><stop offset=".48" stop-color="#69ccff"/><stop offset=".78" stop-color="#308aff"/><stop offset="1" stop-color="#2575ff" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="corona"><stop stop-color="#95ecff"/><stop offset="1" stop-color="#168aff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .craft{animation:climb 3.5s ease-in-out infinite}
+    .fire{animation:flame .27s ease-in-out infinite alternate}
+    .stars{animation:stars 1.7s linear infinite;stroke-dasharray:9 80}
+    .orbit{animation:orbit 6s linear infinite;stroke-dasharray:75 353}
+    @keyframes climb{0%,100%{transform:translateY(6px)}50%{transform:translateY(-6px)}}
+    @keyframes flame{to{transform:scale(.9,1.23)}}
+    @keyframes stars{to{stroke-dashoffset:-89}}
+    @keyframes orbit{to{stroke-dashoffset:-428}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <circle cx="99" cy="92" r="68" fill="#2a84ff" fill-opacity=".11" stroke="#bde2ff" stroke-opacity=".4"/>
+  <circle class="orbit" cx="99" cy="92" r="68" fill="none" stroke="#c0deff" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#daf3ff"><path d="M40 29l3 10 10 3-10 3-3 10-3-10-10-3 10-3zM156 110l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/><circle cx="76" cy="19" r="3"/><circle cx="175" cy="85" r="3"/></g>
+  <g transform="translate(98 93) rotate(39)">
+    <path class="stars" stroke="#afd6ff" opacity=".8" stroke-width="2.5" stroke-linecap="round" d="M-42-45V70M40-76V42M-53-8V25M50-21V71"/>
+    <g class="craft">
+      <g transform="translate(0 35)">
+        <g class="fire"><ellipse rx="30" ry="38" cy="8" fill="url(#corona)"/><path d="M-10 0Q-13 16 0 44Q13 16 10 0" fill="url(#flame)"/><path d="M-6 0Q-6 12 0 28Q6 12 6 0" fill="white"/></g>
+      </g>
+      <path d="M-14-2Q-39 11-32 43L-14 28H14L32 43Q39 11 14-2Z" fill="url(#blue)" stroke="#a5ceff" stroke-width="1.6"/>
+      <path d="M-16 24H16L12 37H-12Z" fill="#2b4d93" stroke="#b5e6ff" stroke-width="2"/>
+      <path d="M0-70C-26-46-24 4-17 27H17C24 4 26-46 0-70Z" fill="url(#metal)" stroke="#e3f2ff" stroke-width="2"/>
+      <path d="M-15-45Q-10-61 0-70Q10-61 15-45Q0-38-15-45" fill="url(#blue)"/>
+      <circle cy="-18" r="12.5" fill="#102f73" stroke="white" stroke-width="3"/>
+      <path d="M-7-18Q-6-25 1-25" fill="none" stroke="#79ccff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0 6Q-6 15 0 39Q6 15 0 6" fill="#205cc0"/>
+    </g>
+  </g>
+</svg>
+</template></div>
+    <h2>Launch</h2><p>Keep the rocket beside Launch and the cup above the name.</p><a href="https://www.joinhans.io/assets/explore/liftoff.svg">Original SVG ↗</a></section></article></main></body></html>

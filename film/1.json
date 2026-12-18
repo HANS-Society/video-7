@@ -17,5 +17,9 @@
       "One look, and she’s bringing cups instead."
     ]
   ],
-  "sound": []
+  "sound": [],
+  "shot": [
+    0,
+    2.4
+  ]
 }

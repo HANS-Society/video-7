@@ -18,44 +18,55 @@ Deliver portrait 1080 × 1920 and landscape 1920 × 1080 at 30 frames per second
 
 Advertisement · Both
 
-Let the viewer see the benefit in the opening shot. Prove it before the last frame. Keep the daylight warm and the narrator lightly amused.
+Compose each layout around the same warm, lightly amused read. Preserve every signed line. Let the cuts follow the voice.
 
-Compose portrait and landscape separately around one read. Plan the text and action for each frame.
+## Studio direction · Who’s bringing the cups?
 
-Treat the 116-second storyboard as a guide. Follow the full natural read in both layouts.
+01 · First frame. Liv is still gripping wet ice when she sees “Ice · Ben”. Keep “A fictional example” in the top left across all four shots. Release at 3.80. One tap at 4.20 changes “I’ll bring cups” to “Cups · Liv”. Brush the stack at 6.60. Save the lift.
 
-Keep all 195 signed words. Let questions lift. Move the pictures, captions and music around one steady read. Never retime the voice. Return word changes for author approval.
+02 · Three bags of ice. One full jug. Nothing under the spout. Let the question land. Trace the cup on the torn napkin. At 18.40 Mateo’s blue pen lifts and the pearl cursor takes over. Hold the full HANS tile and name from 18.80 to 21.00.
 
-## Film direction · HANS Society
+03 · Keep the crooked stripe on the sketch as it slides into chat. Follow the spark to “Dream Room”. Under “Hivemind”, “Post” is the only action. Leave counts and names off the card. Rosa’s pencil enters with her coral cuff.
 
-**Open** · Liv puts back a second bag of ice. Follow the striped cup back to Mateo’s sketch. Reveal the white H with HANS Society when his agent joins.
+04 · Let Rosa sketch the problem. Two unlabelled hands tap Ice at 35.80 and 35.95. Stop the tune on the two identical ticks. Hold the mistake long enough to feel it. Mateo folds Rosa’s note into the post. Now both phones read “Ice · Ben”.
 
-**Close** · Let Mateo pour. Liv shares the app. Hold the white H and “Build it. Launch it. All with HANS Society.” above “www.joinhans.io” on navy. The invitation itself carries the last spoken words. Keep the address and credit silent.
+05 · Slide the plan under the two phones. Mateo checks both names, then taps “Approve” at 50.60. The paper turns to “Community vote” at 50.90. Keep these as two separate decisions.
 
-**Use this credit** · “A HANS Society film”
+06 · Pass the list from the lilac sleeve to the rust sleeve. Match the double tap in scene 4 at 64.00 and 64.15. This time the music answers. Both phones say “Ice · Ben” and then “Cups · Liv”.
 
-Set HANS Society in Unbounded Bold. Keep a quarter of the emblem’s width clear on each side.
-Flag conflicts with signed material for review. Use these references without embedding external files.
+07 · “Test accepted”. Turn the page to show time passing. Stamp “Reward approved” at 72.80. At 73.10 roll one official UBAI coin onto the tester’s sheet. Carry it out with the paper. No amount, claim or wallet.
 
-- Official UBAI coin · https://app.joinhans.io/assets/brand/hans/ubai-token.svg
-- HANS emblem · https://app.joinhans.io/assets/brand/hans/hans-mark.svg
-- Pearl · https://app.joinhans.io/assets/brand/v2/pearl/pearl-poster.webp
-- HANS mark for dark backgrounds · https://app.joinhans.io/assets/brand/hans/hans-mark-white.svg
+08 · Let the audience guess a name. Show “Picnic List” and “I’ll Bring” as two entries. The community’s pick gets a beat alone under the cup icon before “Live” lights up at 85.10.
 
-Read `design/README.md` for the striped cup, two taps, missing pour and closing frame. Use `design/opening.json` when the agent joins Mateo in Scene 2. The wide versions are in `design/landscape/`. Adapt placement and key times to the shot. Keep the signed story and the final credit.
+09 · Put “If the app earns net revenue,” up at 88.80. Add “every eligible contributor gets a share in HANS.” at 90.90. Their eyes meet at 92.80. Keep both clauses on dark paper until they clear together at 96.00. Let the returning freezer hum pull us back to Liv.
+
+10 · Return to Liv’s fingertips at 97.00. Lift once at 98.40. A plain cup fills the gap beneath the jug. Leave the fizz alone. The striped icon lands on the next host’s phone. At 108.00 cut straight to the full HANS tile, invitation, address and credit. Hold for eight seconds.
+
+First match Liv’s grip and the camera at 2.40 in both formats. Watch the cut back before building the rest. Keep the cut paper and fine navy pencil line. The clock follows one natural read. Move the picture when the voice needs room.
+
+## HANS Studio · HANS Society · b407e384
+
+The supplied player draws the real HANS mark in a midnight tile, with blue light around the rim and ice lettering.
+The author’s invitation, address and credit stay exactly as signed. The tile treatment updates the plain mark in
+the older reference notes. Keep the artwork clear. Do not draw a second title, logo, address or credit.
+
+Start with /site/frames.html in the local preview. Watch the five supplied shots in both layouts.
+Read the [art direction](../design/README.md) and [39-shot guide](../design/Shots.md). Match the cut on either side of each.
+The reference reel cannot issue a review ID. Watch the complete edit at /site/ for that.
+
+- [HANS Society](https://www.joinhans.io/studio/kits/hans) · [Official tile](../design/marks.html#hans-mark) · [Pearl](https://www.joinhans.io/studio/characters/pearl)
+- [Hivemind](https://www.joinhans.io/studio/kits/hivemind) · [Dream Room spark](../design/marks.html#dream)
+- [The Factory](https://www.joinhans.io/studio/kits/factory) · [Press](../design/marks.html#factory) · [UBAI](../design/marks.html#ubai-token)
+- [Launch](https://www.joinhans.io/studio/kits/launch) · [Rocket](../design/marks.html#liftoff)
+- [Studio creator guide](https://www.joinhans.io/studio/agents.md)
 
 Animate the full film in the numbered files under `film/`. Keep one visual language and make every transition land.
 For both formats, draw a second composition in `landscapeLayers` for each scene. Check it against the portrait
-composition at the same frame. Keep the cut, timing, captions and sound identical. Keep the signed words in the caption list. Time the cues to the natural read and add effects, music and silence to the sound list. The player handles each layout’s caption breaks and holds.
+composition at the same frame. Keep the cut, timing, captions and sound identical.
 Read the signed overview, storyline and scenes in `source/` as creative reference only. Follow the format in `SPEC.md`.
-Use only the fictional people in the story.
+The interface tells the story in paper. Preserve the signed labels. Use fictional details only.
 
-Keep the hook moving. At the first natural product introduction, show `design/hans-mark.json` alongside the
-approved product name in the shot. Use one official `design/ubai-token.json` on the tester’s sheet in Scene 7, after approval. Show no amount or transfer.
-
-Hold the invitation, address, mark and credit through the last frame. Use the supplied `design/closing.json` group last. It already includes the official H and “A HANS Society film”.
-Shift all key times, including nested keys, together when a drawing changes scenes. Preserve the hidden first pose of a later entrance.
-For a mid-scene entrance, add the earlier zero-opacity key described in `SPEC.md`. Flag missing art or an unclear destination for HANS. Never guess.
+Keep the supplied shots in scenes 1, 2, 9 and 10. The title cues are already in scenes 2 and 10. Preserve the clear areas in `SPEC.md`. Use the supplied UBAI artwork only on the tester’s sheet in scene 7. See `design/README.md`.
 
 Use the page-viewing step to watch each requested layout in `/site/` from beginning to end at phone size. Check every caption, the first and
 last frames, and the movement through the cuts. Fix what you see. The preview is silent. Read the captions aloud
