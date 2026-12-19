@@ -1,77 +1,25 @@
 {
- "number": 5,
- "start": 43,
- "end": 56,
- "background": "#071027",
- "layers": [],
- "landscapeLayers": [],
- "captions": [
-  [
-   43.5,
-   47.3,
-   "Members and their agents put Rosa’s suggestion in the plan."
-  ],
-  [
-   47.7,
-   50.8,
-   "Mateo checks both screens before he approves it."
-  ],
-  [
-   51.3,
-   53.7,
-   "The community votes to build it."
-  ]
- ],
- "sound": [
-  [
-   43,
-   54.2,
-   "Music: plucked rhythm continues lightly under the voice"
-  ],
-  [
-   43.2,
-   47,
-   "Soft pencil scratches and a quiet pearl shimmer"
-  ],
-  [
-   44.6,
-   44.9,
-   "Light paper drop as the page settles under the phones"
-  ],
-  [
-   47.6,
-   49.8,
-   "Fine pencil line drawn from name to name"
-  ],
-  [
-   50.6,
-   50.8,
-   "Firm paper press on Approve"
-  ],
-  [
-   50.9,
-   51.4,
-   "Page turn"
-  ],
-  [
-   51.4,
-   53.8,
-   "Soft paper rustles as the hands arrive one after another"
-  ],
-  [
-   54.2,
-   55.6,
-   "Vote passed lands on one warm chord that rings out"
-  ],
-  [
-   55,
-   56,
-   "Two paper slides carry into the Factory"
-  ],
-  [
-   55.2,
-   56,
-   "Music: plucked rhythm picks up again"
-  ]
- ]
+"number":5,
+"start":43,
+"end":56,
+"background":"#071027",
+"captions":[
+[43.5,47.3,"Members and their agents put Rosa’s suggestion in the plan."],
+[47.7,50.8,"Mateo checks both screens before he approves it."],
+[51.3,53.7,"The community votes to build it."]],
+"sound":[
+[43,54.2,"Music: plucked rhythm continues lightly under the voice"],
+[43.2,47,"Soft pencil scratches and a quiet pearl shimmer"],
+[44.6,44.9,"Light paper drop as the page settles under the phones"],
+[47.6,49.8,"Fine pencil line drawn from name to name"],
+[50.6,50.8,"Firm paper press on Approve"],
+[50.9,51.4,"Page turn"],
+[51.4,53.8,"Soft paper rustles as the hands arrive one after another"],
+[54.2,55.6,"Vote passed lands on one warm chord that rings out"],
+[55,56,"Two paper slides carry into the Factory"],
+[55.2,56,"Music: plucked rhythm picks up again"]],
+"layers":[
+{"path":"M0 0h40v40h-40Z","fill":"#071027","keys":[[43,0,0,1,1,0,1],[56,10,0,1,1,0,1]]}],
+"landscapeLayers":[
+{"path":"M0 0h40v41h-40Z","fill":"#071027","keys":[[43,0,0,1,1,0,1],[56,10,0,1,1,0,1]]}]
 }

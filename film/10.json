@@ -1,112 +1,32 @@
 {
- "number": 10,
- "start": 97,
- "end": 116,
- "background": "#071027",
- "layers": [],
- "landscapeLayers": [],
- "captions": [
-  [
-   99.2,
-   101.4,
-   "This time, Mateo gets to pour."
-  ],
-  [
-   103.4,
-   105.6,
-   "Liv sends the app to next week’s host."
-  ],
-  [
-   108.6,
-   109.3,
-   "Build it."
-  ],
-  [
-   110,
-   110.8,
-   "Launch it."
-  ],
-  [
-   111.5,
-   113.4,
-   "All with HANS Society."
-  ]
- ],
- "sound": [
-  [
-   97,
-   99,
-   "Shop air and freezer hum at full level"
-  ],
-  [
-   97,
-   101.5,
-   "Music: the repeated note opens into the warm plucked tune"
-  ],
-  [
-   98.4,
-   98.7,
-   "Papery knock as the cup stack lifts, once only"
-  ],
-  [
-   99,
-   99.3,
-   "Light tap of the stack landing on the wooden table"
-  ],
-  [
-   99,
-   103.2,
-   "Outdoor air from the first picnic"
-  ],
-  [
-   99.8,
-   100.3,
-   "One cup slides across the table"
-  ],
-  [
-   101.5,
-   103,
-   "Lemonade glugs and fizzes alone, with no music"
-  ],
-  [
-   103.2,
-   108,
-   "Music: plucked tune comes back gently"
-  ],
-  [
-   103.6,
-   103.8,
-   "Small paper tap on Share"
-  ],
-  [
-   104.6,
-   104.8,
-   "Small paper tap on the next host"
-  ],
-  [
-   106.4,
-   107.4,
-   "Soft landing bounce as the cup arrives on the new phone"
-  ],
-  [
-   108,
-   111.5,
-   "Music: a fuller final phrase, low under the voice"
-  ],
-  [
-   111.5,
-   116,
-   "Music: the final chord lands and rings to the last frame"
-  ]
- ],
- "shot": [
-  99,
-  103.2
- ],
- "closing": {
-  "start": 108,
-  "credit": "A HANS Society film",
-  "action": "Build it. Launch it. All with HANS Society.",
-  "address": "www.joinhans.io"
- }
+"number":10,
+"start":97,
+"end":116,
+"background":"#071027",
+"captions":[
+[99.2,101.4,"This time, Mateo gets to pour."],
+[103.4,105.6,"Liv sends the app to next week’s host."],
+[108.6,109.3,"Build it."],
+[110,110.8,"Launch it."],
+[111.5,113.4,"All with HANS Society."]],
+"sound":[
+[97,99,"Shop air and freezer hum at full level"],
+[97,101.5,"Music: the repeated note opens into the warm plucked tune"],
+[98.4,98.7,"Papery knock as the cup stack lifts, once only"],
+[99,99.3,"Light tap of the stack landing on the wooden table"],
+[99,103.2,"Outdoor air from the first picnic"],
+[99.8,100.3,"One cup slides across the table"],
+[101.5,103,"Lemonade glugs and fizzes alone, with no music"],
+[103.2,108,"Music: plucked tune comes back gently"],
+[103.6,103.8,"Small paper tap on Share"],
+[104.6,104.8,"Small paper tap on the next host"],
+[106.4,107.4,"Soft landing bounce as the cup arrives on the new phone"],
+[108,111.5,"Music: a fuller final phrase, low under the voice"],
+[111.5,116,"Music: the final chord lands and rings to the last frame"]],
+"shot":[99,103.2],
+"closing":{"start":108,"credit":"A HANS Society film","action":"Build it. Launch it. All with HANS Society.","address":"www.joinhans.io"},
+"layers":[
+{"path":"M0 0h40v40h-40Z","fill":"#071027","keys":[[97,0,0,1,1,0,1],[116,10,0,1,1,0,1]]}],
+"landscapeLayers":[
+{"path":"M0 0h40v41h-40Z","fill":"#071027","keys":[[97,0,0,1,1,0,1],[116,10,0,1,1,0,1]]}]
 }

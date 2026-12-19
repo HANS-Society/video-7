@@ -1,51 +1,20 @@
 {
- "number": 9,
- "start": 88,
- "end": 97,
- "background": "#071027",
- "layers": [],
- "landscapeLayers": [],
- "captions": [
-  [
-   88.8,
-   94.8,
-   "If the app earns net revenue, every eligible contributor gets a share in HANS."
-  ]
- ],
- "sound": [
-  [
-   88,
-   88.8,
-   "Music: the fuller chord decays"
-  ],
-  [
-   88,
-   91.4,
-   "Two soft room tones, one for each desk"
-  ],
-  [
-   88.8,
-   94.8,
-   "Music: plucked tune returns, slower and quieter"
-  ],
-  [
-   92.8,
-   93.6,
-   "No effect on the shared look, only the quiet tune"
-  ],
-  [
-   94.8,
-   97,
-   "Freezer hum and shop air fade up from far away"
-  ],
-  [
-   94.8,
-   97,
-   "Music: the tune thins to one repeated note"
-  ]
- ],
- "shot": [
-  91.4,
-  94.8
- ]
+"number":9,
+"start":88,
+"end":97,
+"background":"#071027",
+"captions":[
+[88.8,94.8,"If the app earns net revenue, every eligible contributor gets a share in HANS."]],
+"sound":[
+[88,88.8,"Music: the fuller chord decays"],
+[88,91.4,"Two soft room tones, one for each desk"],
+[88.8,94.8,"Music: plucked tune returns, slower and quieter"],
+[92.8,93.6,"No effect on the shared look, only the quiet tune"],
+[94.8,97,"Freezer hum and shop air fade up from far away"],
+[94.8,97,"Music: the tune thins to one repeated note"]],
+"shot":[91.4,94.8],
+"layers":[
+{"path":"M0 0h40v40h-40Z","fill":"#071027","keys":[[88,0,0,1,1,0,1],[97,10,0,1,1,0,1]]}],
+"landscapeLayers":[
+{"path":"M0 0h40v41h-40Z","fill":"#071027","keys":[[88,0,0,1,1,0,1],[97,10,0,1,1,0,1]]}]
 }

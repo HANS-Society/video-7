@@ -1,62 +1,22 @@
 {
- "number": 7,
- "start": 70,
- "end": 77,
- "background": "#071027",
- "layers": [],
- "landscapeLayers": [],
- "captions": [
-  [
-   70.3,
-   71.9,
-   "The test is accepted."
-  ],
-  [
-   72.7,
-   76.4,
-   "The member who checked the app earns a UBAI reward."
-  ]
- ],
- "sound": [
-  [
-   70,
-   72.8,
-   "Music: plucked rhythm continues lightly"
-  ],
-  [
-   70.2,
-   70.4,
-   "Small paper press for Test accepted"
-  ],
-  [
-   72.2,
-   72.6,
-   "Quick page flip"
-  ],
-  [
-   72.8,
-   73.1,
-   "Soft felt thump for the stamp while the rhythm rests one beat"
-  ],
-  [
-   73.1,
-   74,
-   "Short metallic roll and a gentle settle as the coin lands"
-  ],
-  [
-   73.2,
-   76,
-   "Music: the rhythm carries on"
-  ],
-  [
-   76,
-   76.7,
-   "Paper slide as the sheet leaves with the coin"
-  ],
-  [
-   76,
-   77,
-   "Music: the rhythm thins to a few notes"
-  ]
- ]
+"number":7,
+"start":70,
+"end":77,
+"background":"#071027",
+"captions":[
+[70.3,71.9,"The test is accepted."],
+[72.7,76.4,"The member who checked the app earns a UBAI reward."]],
+"sound":[
+[70,72.8,"Music: plucked rhythm continues lightly"],
+[70.2,70.4,"Small paper press for Test accepted"],
+[72.2,72.6,"Quick page flip"],
+[72.8,73.1,"Soft felt thump for the stamp while the rhythm rests one beat"],
+[73.1,74,"Short metallic roll and a gentle settle as the coin lands"],
+[73.2,76,"Music: the rhythm carries on"],
+[76,76.7,"Paper slide as the sheet leaves with the coin"],
+[76,77,"Music: the rhythm thins to a few notes"]],
+"layers":[
+{"path":"M0 0h40v40h-40Z","fill":"#071027","keys":[[70,0,0,1,1,0,1],[77,10,0,1,1,0,1]]}],
+"landscapeLayers":[
+{"path":"M0 0h40v41h-40Z","fill":"#071027","keys":[[70,0,0,1,1,0,1],[77,10,0,1,1,0,1]]}]
 }

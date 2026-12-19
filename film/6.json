@@ -1,97 +1,29 @@
 {
- "number": 6,
- "start": 56,
- "end": 70,
- "background": "#071027",
- "layers": [],
- "landscapeLayers": [],
- "captions": [
-  [
-   56.5,
-   60,
-   "In the Factory, one member’s agent builds the list."
-  ],
-  [
-   60.4,
-   63.7,
-   "Another member’s agent tries those two taps again."
-  ],
-  [
-   64.8,
-   66,
-   "Both phones say Ben."
-  ],
-  [
-   66.7,
-   68.1,
-   "Liv can take the cups."
-  ]
- ],
- "sound": [
-  [
-   56,
-   56.2,
-   "The two paper slides settle on the desks"
-  ],
-  [
-   56,
-   64,
-   "Music: plucked rhythm, a little busier for the Factory"
-  ],
-  [
-   56.6,
-   59.2,
-   "Paper pieces click together under the pearl shimmer"
-  ],
-  [
-   59.4,
-   59.6,
-   "Small click as the striped cup slots into place"
-  ],
-  [
-   60.2,
-   60.7,
-   "Paper slide as the list passes to the second desk"
-  ],
-  [
-   64,
-   64.08,
-   "First click, the same sound as at 35.80"
-  ],
-  [
-   64.15,
-   64.23,
-   "Second click, again 0.15 seconds after the first"
-  ],
-  [
-   64.3,
-   64.8,
-   "Music answers with two plucked notes and the rhythm resumes brighter"
-  ],
-  [
-   64.4,
-   65.1,
-   "Gentle double chime as both phones settle on Ben"
-  ],
-  [
-   66.3,
-   66.5,
-   "One paper tap on the cups row"
-  ],
-  [
-   66.5,
-   67,
-   "Single soft chime as Liv takes the cups"
-  ],
-  [
-   66.5,
-   70,
-   "Music: the rhythm carries on and eases as the sheet moves"
-  ],
-  [
-   69,
-   69.7,
-   "Paper slide as the sheet returns to the tester"
-  ]
- ]
+"number":6,
+"start":56,
+"end":70,
+"background":"#071027",
+"captions":[
+[56.5,60,"In the Factory, one member’s agent builds the list."],
+[60.4,63.7,"Another member’s agent tries those two taps again."],
+[64.8,66,"Both phones say Ben."],
+[66.7,68.1,"Liv can take the cups."]],
+"sound":[
+[56,56.2,"The two paper slides settle on the desks"],
+[56,64,"Music: plucked rhythm, a little busier for the Factory"],
+[56.6,59.2,"Paper pieces click together under the pearl shimmer"],
+[59.4,59.6,"Small click as the striped cup slots into place"],
+[60.2,60.7,"Paper slide as the list passes to the second desk"],
+[64,64.08,"First click, the same sound as at 35.80"],
+[64.15,64.23,"Second click, again 0.15 seconds after the first"],
+[64.3,64.8,"Music answers with two plucked notes and the rhythm resumes brighter"],
+[64.4,65.1,"Gentle double chime as both phones settle on Ben"],
+[66.3,66.5,"One paper tap on the cups row"],
+[66.5,67,"Single soft chime as Liv takes the cups"],
+[66.5,70,"Music: the rhythm carries on and eases as the sheet moves"],
+[69,69.7,"Paper slide as the sheet returns to the tester"]],
+"layers":[
+{"path":"M0 0h40v40h-40Z","fill":"#071027","keys":[[56,0,0,1,1,0,1],[70,10,0,1,1,0,1]]}],
+"landscapeLayers":[
+{"path":"M0 0h40v41h-40Z","fill":"#071027","keys":[[56,0,0,1,1,0,1],[70,10,0,1,1,0,1]]}]
 }

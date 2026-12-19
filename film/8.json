@@ -1,77 +1,25 @@
 {
- "number": 8,
- "start": 77,
- "end": 88,
- "background": "#071027",
- "layers": [],
- "landscapeLayers": [],
- "captions": [
-  [
-   77.4,
-   78.8,
-   "What would you call it?"
-  ],
-  [
-   79.2,
-   83.2,
-   "In the Launch naming contest, the community picks ‘I’ll Bring’."
-  ],
-  [
-   84.4,
-   85.4,
-   "Now it’s live."
-  ]
- ],
- "sound": [
-  [
-   77,
-   83.2,
-   "Music: plucked tune, a little fuller, builds under the contest"
-  ],
-  [
-   77.1,
-   77.5,
-   "Soft paper crease as the icon edge forms"
-  ],
-  [
-   79.3,
-   79.7,
-   "Paper slide for the first entry"
-  ],
-  [
-   79.9,
-   80.3,
-   "Paper slide for the second entry"
-  ],
-  [
-   82.4,
-   82.7,
-   "Light lift, like a card picked up off a table"
-  ],
-  [
-   83.2,
-   83.4,
-   "Small paper settle under the icon"
-  ],
-  [
-   83.2,
-   84.4,
-   "Music: one sustained note under the name"
-  ],
-  [
-   85.1,
-   85.6,
-   "Gentle glow tone as Live lights up"
-  ],
-  [
-   85.1,
-   88,
-   "Music: the tune opens into a fuller chord and softens"
-  ],
-  [
-   86.2,
-   86.7,
-   "Soft whoosh as the page falls away"
-  ]
- ]
+"number":8,
+"start":77,
+"end":88,
+"background":"#071027",
+"captions":[
+[77.4,78.8,"What would you call it?"],
+[79.2,83.2,"In the Launch naming contest, the community picks ‘I’ll Bring’."],
+[84.4,85.4,"Now it’s live."]],
+"sound":[
+[77,83.2,"Music: plucked tune, a little fuller, builds under the contest"],
+[77.1,77.5,"Soft paper crease as the icon edge forms"],
+[79.3,79.7,"Paper slide for the first entry"],
+[79.9,80.3,"Paper slide for the second entry"],
+[82.4,82.7,"Light lift, like a card picked up off a table"],
+[83.2,83.4,"Small paper settle under the icon"],
+[83.2,84.4,"Music: one sustained note under the name"],
+[85.1,85.6,"Gentle glow tone as Live lights up"],
+[85.1,88,"Music: the tune opens into a fuller chord and softens"],
+[86.2,86.7,"Soft whoosh as the page falls away"]],
+"layers":[
+{"path":"M0 0h40v40h-40Z","fill":"#071027","keys":[[77,0,0,1,1,0,1],[88,10,0,1,1,0,1]]}],
+"landscapeLayers":[
+{"path":"M0 0h40v41h-40Z","fill":"#071027","keys":[[77,0,0,1,1,0,1],[88,10,0,1,1,0,1]]}]
 }
