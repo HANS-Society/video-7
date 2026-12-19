@@ -1,25 +1,66 @@
 {
-  "number": 1,
-  "start": 0,
-  "end": 8,
-  "background": "#071027",
-  "layers": [],
-  "landscapeLayers": [],
-  "captions": [
-    [
-      0.6,
-      3.3,
-      "Liv nearly bought a second bag of ice."
-    ],
-    [
-      3.7,
-      6.4,
-      "One look, and she’s bringing cups instead."
-    ]
+ "number": 1,
+ "start": 0,
+ "end": 8,
+ "background": "#071027",
+ "layers": [],
+ "landscapeLayers": [],
+ "captions": [
+  [
+   0.6,
+   3.3,
+   "Liv nearly bought a second bag of ice."
   ],
-  "sound": [],
-  "shot": [
-    0,
-    2.4
+  [
+   3.7,
+   6.4,
+   "One look, and she’s bringing cups instead."
   ]
+ ],
+ "sound": [
+  [
+   0,
+   6.8,
+   "Low freezer hum under the shop air"
+  ],
+  [
+   0,
+   1.5,
+   "Frost crackles as the wet bag lifts"
+  ],
+  [
+   1.6,
+   2.2,
+   "Soft rustle as the phone comes up"
+  ],
+  [
+   4.2,
+   4.4,
+   "Small paper tap as Liv claims the cups"
+  ],
+  [
+   4.6,
+   5.3,
+   "Wet crunch as the sliding bag meets the others"
+  ],
+  [
+   6.2,
+   6.6,
+   "Freezer lid clunks shut"
+  ],
+  [
+   6.6,
+   6.8,
+   "Fingertips brush the paper cups, with no knock yet"
+  ],
+  [
+   6.8,
+   8,
+   "Shop noise falls away to a thin tone that becomes the pen squeak"
+  ]
+ ],
+ "shot": [
+  0,
+  2.4
+ ]
 }

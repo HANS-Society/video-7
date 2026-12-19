@@ -1,26 +1,72 @@
 {
-  "number": 4,
-  "start": 31,
-  "end": 43,
-  "background": "#071027",
-  "layers": [],
-  "landscapeLayers": [],
-  "captions": [
-    [
-      31.4,
-      32.9,
-      "Rosa spots a snag."
-    ],
-    [
-      33.2,
-      35.6,
-      "What if two of us tap ice at once?"
-    ],
-    [
-      37.7,
-      40.1,
-      "Show who got there first, she suggests."
-    ]
+ "number": 4,
+ "start": 31,
+ "end": 43,
+ "background": "#071027",
+ "layers": [],
+ "landscapeLayers": [],
+ "captions": [
+  [
+   31.4,
+   32.9,
+   "Rosa spots a snag."
   ],
-  "sound": []
+  [
+   33.2,
+   35.6,
+   "What if two of us tap ice at once?"
+  ],
+  [
+   37.7,
+   40.1,
+   "Show who got there first, she suggests."
+  ]
+ ],
+ "sound": [
+  [
+   31,
+   35.8,
+   "Music: plucked rhythm continues under the voice"
+  ],
+  [
+   31.2,
+   32.8,
+   "Quick pencil strokes as Rosa draws the second phone"
+  ],
+  [
+   35.8,
+   35.88,
+   "First crisp rounded paper click, and the music stops dead"
+  ],
+  [
+   35.95,
+   36.03,
+   "Second crisp rounded paper click, 0.15 seconds after the first"
+  ],
+  [
+   36.03,
+   37.6,
+   "Intentional silence over soft room tone"
+  ],
+  [
+   37.8,
+   38.2,
+   "Light paper slide as the note arrives"
+  ],
+  [
+   40.4,
+   40.8,
+   "Soft paper fold as Mateo takes the note into the post"
+  ],
+  [
+   40.8,
+   41.6,
+   "Gentle double chime as both ticks become one name"
+  ],
+  [
+   40.8,
+   43,
+   "Music: plucked rhythm returns a little warmer"
+  ]
+ ]
 }

@@ -1,36 +1,82 @@
 {
-  "number": 2,
-  "start": 8,
+ "number": 2,
+ "start": 8,
+ "end": 21,
+ "background": "#071027",
+ "layers": [],
+ "landscapeLayers": [],
+ "captions": [
+  [
+   9,
+   14.4,
+   "At Mateo’s last picnic, there were three bags of ice and a jug of lemonade."
+  ],
+  [
+   14.9,
+   16.5,
+   "Know what was missing?"
+  ],
+  [
+   17.1,
+   18.3,
+   "A single cup."
+  ]
+ ],
+ "sound": [
+  [
+   8,
+   9.4,
+   "Pen squeak runs backwards as the stripes unspool"
+  ],
+  [
+   9.4,
+   18.4,
+   "Light breeze, distant birds and the slow drip of melting ice"
+  ],
+  [
+   13.6,
+   14,
+   "Glass base of the jug knocks on the wooden table"
+  ],
+  [
+   14.2,
+   14.5,
+   "One drip of lemonade lands on bare wood"
+  ],
+  [
+   15,
+   16.6,
+   "Blue pen scratches the cup outline on the napkin"
+  ],
+  [
+   17,
+   17.5,
+   "Pen stroke for the first stripe"
+  ],
+  [
+   17.7,
+   18.2,
+   "Pen stroke for the crooked second stripe"
+  ],
+  [
+   18.4,
+   19.2,
+   "Airy shimmer as the pearl cursor arrives"
+  ],
+  [
+   18.8,
+   21,
+   "Low warm swell under the mark, tail carries into the napkin slide"
+  ]
+ ],
+ "shot": [
+  18.4,
+  21
+ ],
+ "opening": {
+  "start": 18.4,
   "end": 21,
-  "background": "#071027",
-  "layers": [],
-  "landscapeLayers": [],
-  "captions": [
-    [
-      9,
-      14.4,
-      "At Mateo’s last picnic, there were three bags of ice and a jug of lemonade."
-    ],
-    [
-      14.9,
-      16.5,
-      "Know what was missing?"
-    ],
-    [
-      17.1,
-      18.3,
-      "A single cup."
-    ]
-  ],
-  "sound": [],
-  "shot": [
-    18.4,
-    21
-  ],
-  "opening": {
-    "start": 18.4,
-    "end": 21,
-    "title": "HANS Society",
-    "position": "top"
-  }
+  "title": "HANS Society",
+  "position": "top"
+ }
 }
